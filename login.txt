@@ -1,1 +1,2 @@
 Login feature example
+More login functionality
